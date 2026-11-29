@@ -1,28 +1,32 @@
 {
- "_about": "Journal metrics shown as badges in the publication list. 'if' = Clarivate Journal Impact Factor; 'jcr' = metric year; 'q' = best JIF quartile across JCR categories; 'if_fmt' = optional exact display string; 'tag' = optional note shown after the chips. Leave 'if' null to hide the badge. Run tools/build_publications.py after editing.",
+ "_about": "Journal metrics shown as badges in the publication list. 'if' = Clarivate Journal Impact Factor; 'jcr' = metric year; 'q' = best JIF quartile across JCR categories; 'if_fmt' = optional exact display string; 'top' = optional category rank band (e.g. Top 1%), user-supplied; 'tag' = optional note shown after the chips. Leave 'if' null to hide the badge. Run tools/build_publications.py after editing.",
  "Nature Communications": {
   "if": 18.1,
   "jcr": "2025 JIF (JCR 2026)",
   "q": "Q1",
-  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "top": "Top 10%"
  },
  "Carbohydrate Polymers": {
   "if": 13.2,
   "jcr": "2025 JIF (JCR 2026)",
   "q": "Q1",
-  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "top": "Top 1%"
  },
  "Chemical Engineering Journal": {
   "if": 12.5,
   "jcr": "2025 JIF (JCR 2026)",
   "q": "Q1",
-  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "top": "Top 5%"
  },
  "International Journal of Biological Macromolecules": {
   "if": 8.7,
   "jcr": "2025 JIF (JCR 2026)",
   "q": "Q1",
-  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "top": "Top 10%"
  },
  "ChemSusChem": {
   "if": 6.0,
@@ -60,7 +64,8 @@
   "if": 4.6,
   "jcr": "2025 JIF (JCR 2026)",
   "q": "Q1",
-  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "top": "Top 10%"
  },
  "Fashion and Textiles": {
   "if": 3.7,
