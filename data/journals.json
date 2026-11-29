@@ -1,0 +1,106 @@
+{
+ "_about": "Journal metrics shown as badges in the publication list. 'if' = Clarivate Journal Impact Factor; 'jcr' = metric year; 'q' = best JIF quartile across JCR categories; 'if_fmt' = optional exact display string; 'tag' = optional note shown after the chips. Leave 'if' null to hide the badge. Run tools/build_publications.py after editing.",
+ "Nature Communications": {
+  "if": 18.1,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q1",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Carbohydrate Polymers": {
+  "if": 13.2,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q1",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Chemical Engineering Journal": {
+  "if": 12.5,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q1",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "International Journal of Biological Macromolecules": {
+  "if": 8.7,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q1",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "ChemSusChem": {
+  "if": 6.0,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q2",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "note": "value after Clarivate Oct 2026 correction"
+ },
+ "ACS Applied Materials &amp; Interfaces": {
+  "if": 7.9,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q1",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "note": "value after Clarivate Oct 2026 correction"
+ },
+ "ACS Macro Letters": {
+  "if": 4.9,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q2",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Physical Chemistry Chemical Physics": {
+  "if": 3.0,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q2",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Polymer": {
+  "if": 5.1,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q1",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Cellulose": {
+  "if": 4.6,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q1",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Fashion and Textiles": {
+  "if": 3.7,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q2",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Fibers and Polymers": {
+  "if": 3.1,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q2",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Data in Brief": {
+  "if": 1.9,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q2",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Polymer Korea": {
+  "if": 1.0,
+  "jcr": "2025 JIF (JCR 2026)",
+  "q": "Q4",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)"
+ },
+ "Materials Science and Engineering: C": {
+  "if": 5.88,
+  "if_fmt": "5.880",
+  "jcr": "2019 JIF (JCR 2020)",
+  "q": "Q1",
+  "tag": "2019 JIF",
+  "src": "User-supplied from JCR 2026 public tables, category quartile data and Clarivate Oct 2026 corrections (2026-11-29)",
+  "note": "title ceased 2021 (continued as Biomaterials Advances); original journal's 2019 metrics shown"
+ },
+ "Textile Science and Engineering": {
+  "if": null,
+  "jcr": null,
+  "q": null,
+  "src": null,
+  "idx": "KCI",
+  "note": "KCI-indexed; not in JCR"
+ }
+}
