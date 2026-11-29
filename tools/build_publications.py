@@ -24,9 +24,11 @@ def metric_badges(jname):
     m = journals.get(jname) or {}
     chips = []
     if m.get("if") is not None:
-        chips.append(f'<span class="jm" title="Journal Impact Factor, {m["jcr"]} (Clarivate)">IF {m["if"]:.1f}</span>')
+        chips.append(f'<span class="jm" title="Journal Impact Factor, {m["jcr"]} (Clarivate)">IF {m.get("if_fmt") or format(m["if"], ".1f")}</span>')
     if m.get("q"):
-        chips.append(f'<span class="jm jm-q" title="Best JCR category quartile, {m["jcr"]}">{m["q"]}</span>')
+        chips.append(f'<span class="jm jm-q" title="Best JIF quartile across JCR categories, {m["jcr"]}">{m["q"]}</span>')
+    if m.get("tag"):
+        chips.append(f'<span class="jm-tag">({m["tag"]})</span>')
     if m.get("idx"):
         chips.append(f'<span class="jm" title="Indexed in {m["idx"]}">{m["idx"]}</span>')
     return f' <span class="jms">{"".join(chips)}</span>' if chips else ""

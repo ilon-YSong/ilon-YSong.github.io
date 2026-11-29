@@ -409,3 +409,4 @@ html[lang="ko"] .hero h1 .accent { white-space: nowrap; }
 .jm { display: inline-block; padding: 1px 6px; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); font-size: 10px; line-height: 1.5; letter-spacing: .03em; text-transform: none; white-space: nowrap; }
 .jm-q { border-color: var(--accent); color: var(--accent); }
 .pub-meta .jms { margin-right: 2px; }
+.jm-tag { font-size: 10px; color: var(--muted, #777); align-self: center; }
