@@ -403,3 +403,9 @@ html[lang="ko"] body { word-break: keep-all; }
 html[lang="ko"] .cv { grid-template-columns: 104px 1fr; }
 html[lang="ko"] .hero h1 .accent { white-space: nowrap; }
 .feature-cap .news { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* ---------- journal metric chips (IF / quartile / index) ---------- */
+.jms { display: inline-flex; gap: 4px; margin: 0 4px 0 6px; vertical-align: 1px; }
+.jm { display: inline-block; padding: 1px 6px; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); font-size: 10px; line-height: 1.5; letter-spacing: .03em; text-transform: none; white-space: nowrap; }
+.jm-q { border-color: var(--accent); color: var(--accent); }
+.pub-meta .jms { margin-right: 2px; }
