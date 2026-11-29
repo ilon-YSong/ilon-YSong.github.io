@@ -27,6 +27,8 @@ def metric_badges(jname):
         chips.append(f'<span class="jm" title="Journal Impact Factor, {m["jcr"]} (Clarivate)">IF {m.get("if_fmt") or format(m["if"], ".1f")}</span>')
     if m.get("q"):
         chips.append(f'<span class="jm jm-q" title="Best JIF quartile across JCR categories, {m["jcr"]}">{m["q"]}</span>')
+    if m.get("top"):
+        chips.append(f'<span class="jm jm-top" title="Rank within best JCR category, {m["jcr"]}">{m["top"]}</span>')
     if m.get("tag"):
         chips.append(f'<span class="jm-tag">({m["tag"]})</span>')
     if m.get("idx"):
