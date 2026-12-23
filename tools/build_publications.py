@@ -77,10 +77,10 @@ start, end = "<!-- PUBS:START -->", "<!-- PUBS:END -->"
 if start not in page:
     page = re.sub(r'(<ol class="year-groups">)(.*?)(\n        </ol>)', lambda m: m.group(1) + "\n" + start + m.group(2) + "\n" + end + m.group(3), page, count=1, flags=re.S)
 page = re.sub(re.escape(start) + r".*?" + re.escape(end), start + "\n" + "\n".join(out) + "\n" + end, page, flags=re.S)
-# Featured papers: refresh "Cited by" by DOI
+# Featured papers: refresh "Cited by" by DOI (left empty at 0)
 by_doi = {p["doi"].lower(): p.get("cites") for p in pubs}
-page = re.sub(r'(<span class="cites" data-doi="([^"]+)">)Cited by \d+(</span>)',
-              lambda m: f"{m.group(1)}Cited by {by_doi.get(m.group(2), 0)}{m.group(3)}" if m.group(2) in by_doi else m.group(0), page)
+page = re.sub(r'(<span class="cites" data-doi="([^"]+)">)(?:Cited by \d+)?(</span>)',
+              lambda m: m.group(1) + (f"Cited by {by_doi[m.group(2)]}" if by_doi[m.group(2)] else "") + m.group(3) if m.group(2) in by_doi else m.group(0), page)
 # Featured papers: metric chips after the journal name (between JM markers)
 page = re.sub(r'(<p class="pub-meta mono"><span class="accent">)([^<]+)(</span>)(?:<!--JM-->.*?<!--/JM-->)?',
               lambda m: m.group(1) + m.group(2) + m.group(3) + "<!--JM-->" + metric_badges(m.group(2)) + "<!--/JM-->", page)
