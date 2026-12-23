@@ -1,5 +1,33 @@
 [
  {
+  "doi": "10.1016/j.carbpol.2026.126156",
+  "y": 2026,
+  "t": "Cosolvent engineering of liquid crystalline phase in cellulose/ionic liquid solutions for anisotropic regenerated films",
+  "j": "Carbohydrate Polymers",
+  "v": "In press",
+  "p": "126156",
+  "a": [
+   "D. You",
+   "Y. Song",
+   "H. Kim"
+  ],
+  "toc": "assets/img/toc-2026-carbpol-126156.webp",
+  "toc_thumb": "assets/img/toc-2026-carbpol-126156-600.webp",
+  "toc_source": "Elsevier (original TOC graphic, provided by the author)",
+  "corr": [
+   "H. Kim"
+  ],
+  "first": [
+   "D. You",
+   "Y. Song"
+  ],
+  "cites": 0,
+  "areas": [
+   "cellulose",
+   "polymer"
+  ]
+ },
+ {
   "doi": "10.1016/j.cej.2026.182203",
   "y": 2026,
   "t": "Architecturally tailored starpolymer catalysts for efficient CO<sub>2</sub> cycloaddition at room temperature and atmospheric pressure",
